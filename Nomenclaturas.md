@@ -1,4 +1,5 @@
 US# <NÚMERO>*:   HISTORIA DE USUARIO
+
 TK# <NÚMERO>*:   TAREA DE LA HISTORIA DE USUARIO.
 
 *Nota: el número será la prioridad de la historia de usuario y/o tarea. 

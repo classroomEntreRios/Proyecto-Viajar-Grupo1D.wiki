@@ -11,3 +11,4 @@ Para reparar Angular:
 
 * npm install 
 
+* https://www.campusmvp.es/recursos/post/truco-actualizar-a-la-ultima-las-versiones-de-dependencias-npm-en-package-json.aspx

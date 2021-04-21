@@ -1,5 +1,5 @@
 Para reparar Angular:
-* npm remove -g angular-cli
+* npm remove -g @angular/cli
 
 * npm install -g @angular/cli@latest 
 

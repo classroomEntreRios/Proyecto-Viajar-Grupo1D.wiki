@@ -1,3 +1,10 @@
+Importante!!
+
+Agregar:
+* npm install --save @types/jquery
+
+
+
 Para reparar Angular:
 * npm remove -g @angular/cli
 

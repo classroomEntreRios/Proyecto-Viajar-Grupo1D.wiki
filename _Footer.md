@@ -2,7 +2,7 @@ Importante!!
 
 Agregar:
 * npm install --save @types/jquery
-
+* npm install ngx-color-picker --save
 
 
 Para reparar Angular:

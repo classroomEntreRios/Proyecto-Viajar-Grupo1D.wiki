@@ -3,6 +3,7 @@ Importante!!
 Agregar:
 * npm install --save @types/jquery
 * npm install ngx-color-picker --save
+* npm i bootstrap-icons
 
 
 Para reparar Angular:

@@ -5,6 +5,7 @@ Agregar:
 * npm install ngx-color-picker --save
 * npm i bootstrap-icons
 * npm install --save @ckeditor/ckeditor5-angular
+* npm install --save @ckeditor/ckeditor5-build-classic
 
 
 Para reparar Angular:

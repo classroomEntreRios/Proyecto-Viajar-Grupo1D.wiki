@@ -6,6 +6,7 @@ Agregar:
 * npm i bootstrap-icons
 * npm install --save @ckeditor/ckeditor5-angular
 * npm install --save @ckeditor/ckeditor5-build-classic
+* npm install emailjs-com --save
 
 
 Para reparar Angular:
